@@ -1,5 +1,5 @@
 # Project Dependencies
-1. Download Hibernate version <4.3.9.Final> from http://hibernate.org/orm/downloads/
+1. Download Hibernate version 4.3.9.Final from http://hibernate.org/orm/downloads/
 2. Add to your class path the following jars:
   - lib/jra/hibernate-entitymanager-4.3.9.Final.jar
   - lib/required/* (all jar files)
